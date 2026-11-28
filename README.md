@@ -1,4 +1,4 @@
-🇫🇷 [Lire en français](README.fr.md)
+🇬🇧 [Read in English](README.md)
 # Sawti 360 — Le doublage de confiance
 
 *Faire voyager les œuvres tunisiennes en derja, avec un doublage éthique et supervisé par des humains.*
